@@ -1,6 +1,6 @@
 # SubastaLumina: Charity Online Auction
 
-**Developer:** Mark Niel Pilo (BSIT-3A) · **Users:** Auction admin, Bidder
+**Developer:** Mark Niel Pilo (BSIT-3A) · **Users:** Auction admin, Bidder  
 **Final pull request deadline:** Friday, December 4
 
 ---
@@ -23,7 +23,7 @@ To develop an online auction that runs for several days and accepts bids from an
 - Key feature: a bid must beat the current highest bid by a minimum increment and is refused after the closing time. Item pages refresh every few seconds to show the latest bid
 - Search or filter on the main list, with pagination once records pass 20
 
-**Main CRUD resources (minimum):** Auction items, Bids, Winners
+**Main CRUD resources (minimum):** Auction items, Bids, Winners  
 **Key feature beyond CRUD:** A bid must beat the current highest bid by a minimum increment and is refused after the closing time. Item pages refresh every few seconds to show the latest bid
 
 ## Who can do what
